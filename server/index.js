@@ -1,8 +1,6 @@
-const http = require('http');
 const express= require('express');
 const app = express();
 const PORT = 5000;
-// const server = http.createServer(app);
 
 app.get('/', (req, res) => {
     res.send('Nodejs Response from Cricketgamesatme.com');
